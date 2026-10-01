@@ -1,0 +1,7 @@
+com.pentathon.trustedzone.app-pngs-0 C:\Users\harin\Downloads\TrustedZone (1)\TrustedZone\src\app\build\generated\res\pngs\debug
+com.pentathon.trustedzone.app-resValues-1 C:\Users\harin\Downloads\TrustedZone (1)\TrustedZone\src\app\build\generated\res\resValues\debug
+com.pentathon.trustedzone.app-packageDebugResources-2 C:\Users\harin\Downloads\TrustedZone (1)\TrustedZone\src\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.pentathon.trustedzone.app-packageDebugResources-3 C:\Users\harin\Downloads\TrustedZone (1)\TrustedZone\src\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.pentathon.trustedzone.app-debug-4 C:\Users\harin\Downloads\TrustedZone (1)\TrustedZone\src\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.pentathon.trustedzone.app-debug-5 C:\Users\harin\Downloads\TrustedZone (1)\TrustedZone\src\app\src\debug\res
+com.pentathon.trustedzone.app-main-6 C:\Users\harin\Downloads\TrustedZone (1)\TrustedZone\src\app\src\main\res

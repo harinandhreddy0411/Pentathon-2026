@@ -1,0 +1,35 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.pentathon.trustedzone'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.pentathon.trustedzone"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    signingConfigs {
+        release {
+            storeFile file(System.getenv("TRUSTEDZONE_KEYSTORE") ?: "release.jks")
+            storePassword System.getenv("TRUSTEDZONE_KEYSTORE_PASS")
+            keyAlias "pentathon"
+            keyPassword System.getenv("TRUSTEDZONE_KEY_PASS")
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
