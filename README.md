@@ -6,8 +6,8 @@ TrustedZone is the attestation client field devices use to prove they have not b
 
 ## Challenge description (for participants)
 
-> **Trusted Zone**
-> **Difficulty:** Medium
+> **Trusted Zone**  
+> **Difficulty:** Medium  
 > **Author:** *HarinandhReddy*
 >
 > TrustedZone gates two cached device-attestation records behind three checks: nothing tracing the process, nothing suspicious mapped into memory, and a signing certificate that matches what the client expects.
